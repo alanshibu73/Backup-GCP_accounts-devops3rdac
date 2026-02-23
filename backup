@@ -1,0 +1,90 @@
+   14  parted /dev/sdb
+   15  mkfs.xfs /dev/sdb1 
+   1 mkfs.xfs /dev/sdb
+   17  lsblk
+   18  mkdir /data
+   19  mount  /dev/sdb /data
+   20  df -h
+   21  blkid  /dev/sdb
+   22  blkid  /dev/sdb
+   23  vi /etc/fstab
+   24  vi /etc/fstab
+   25  lsblk
+   26  cd /
+   27  ls -ltrha
+   28  cd data
+   29  ls -ltrha
+   30  clear
+   31  podman info | grep -i graphroot
+   32  docker info | grep -i graphroot
+   33  cd /
+   34  yum install docker
+   35  podman info | grep -i graphroot
+   36  systemctl status docker
+   37  systemctl status podman
+   38  systemctl stop podman
+   39  systemctl status podman
+   40  ps aux | grep -E "docker|podman"
+   41  kill -9 15187
+   42  mkdir -p /data/containers/storage
+   43  df -h /data
+   44  df -h /data
+   45  rsync -aHAX --progress /var/lib/containers/storage/ /data/containers/storage/
+   46  yum install rsync
+   47  rsync -aHAX --progress /var/lib/containers/storage/ /data/containers/storage/
+   48  getenforce
+   49  rsync -aHAX --progress /var/lib/containers/storage/ /data/containers/storage/
+   50  du -sh /var/lib/containers/storage
+   51  du -sh /data/containers/storage
+   52  vi /etc/containers/storage.conf
+   53  clear
+   54  semanage fcontext -a -e /var/lib/containers/storage /data/containers/storage
+   55  dnf install policycoreutils-python-utils -y
+   56  semanage fcontext -a -e /var/lib/containers/storage /data/containers/storage
+   57  restorecon -Rv /data/containers/storage
+   58  vi /etc/containers/storage.conf
+   59  systemctl start docker
+   60  systemctl start podman
+   61  systemctl start docker
+   62  podman info | grep -i graphroot
+   63  vi /etc/containers/storage.conf
+   64  systemctl status docker
+   65  systemctl status podman
+   66  podman info | grep -i graphroot
+   67  cd /data/containers
+   68  cd storage
+   69  ls -ltrha
+   70  podman system reset -f
+   71  rm -rf /var/lib/containers/storage
+   72  rm -rf /data/containers/storage
+   73  vi /etc/containers/storage.conf
+   74  mkdir -p /data/containers/storage
+   75  semanage fcontext -a -e /var/lib/containers/storage /data/containers/storage
+   76  restorecon -Rv /data/containers/storage
+   77  podman info | grep -i graphroot
+   78  podman info | grep -i graphroot
+   79  ls -l /data/containers/storage
+   80  tar --numeric-owner --exclude=/proc --exclude=/sys --exclude=/dev --exclude=/tmp --exclude=/run --exclude=/mnt --exclude=/media --exclude=/lost+found --exclude=/data --exclude=/var/lib/containers -czpf /root/rhel8-rootfs.tar.gz /
+   81  ls -lh /root/rhel8-rootfs.tar.gz
+   82  podman import /root/rhel8-rootfs.tar.gz rhel8-custom:latest
+   83  docker images
+   84  podman run -it rhel8-custom:latest /bin/bash
+   85  docker run -it rhel8-custom:latest /bin/bash
+   86  cd /
+   87  docker run -it rhel8-custom:latest /bin/bash
+   88  docker run -it rhel8-custom:latest /bin/bash
+   89  cd /
+   90  history
+   91  docker run -it rhel8-custom:latest /bin/bash
+   92  docker images
+   93  ls -ltrha
+   94  cd root
+   95  ls -ltrha
+   96  cd /data/
+   97  ls -ltrha
+   98  cd containers/
+   99  ls -ltrha
+  100  cd storage/
+  101  ls -ltrha
+  102  lsblk
+  103  history
